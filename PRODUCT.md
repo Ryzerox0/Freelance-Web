@@ -45,7 +45,7 @@ Un interlocuteur unique, du premier échange à la mise en ligne, qui explique s
 - Mosaïk, projet personnel réel et gratuit (galerie photo partagée par QR code), présenté en premier dans Réalisations par une capture fixe (`images/realisation-mosaik*.webp`), sans lien tant qu'il n'est pas en ligne avec ses textes légaux (décision D8 de l'espace juridique, 09/11/2026). Aucun client : ne pas le présenter comme une référence commerciale.
 - Portrait de Baptiste (`images/portrait.webp`).
 - Grille de tarifs indicatifs et FAQ dans `index.html`.
-- Compétences techniques confirmées par l'utilisateur (14/10/2026) : HTML, CSS, JavaScript, Git et GitHub. Rien d'autre ne doit être affiché.
+- Compétences techniques affichées : HTML, CSS, JavaScript, Git et GitHub (confirmées le 14/10/2026), plus GSAP, Cloudflare Pages et Lighthouse, réellement utilisés dans ses sites, ajoutés le 09/12/2026 à sa demande (« rajoute ce que tu veux pour rassurer »). Chaque outil est suivi de ce qu'il apporte au client. Rien d'autre ne doit être affiché (Node.js volontairement non affiché).
 - Aucun client réel, témoignage, résultat chiffré, avis, certification ou expérience datée : ne pas en inventer. Le parcours se limite à ce que dit déjà le site.
 
 ## Product Principles

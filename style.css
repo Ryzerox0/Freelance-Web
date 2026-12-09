@@ -919,21 +919,43 @@ input {
 }
 
 .skill-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
   margin: 0 0 14px;
   padding: 0;
+  border-top: 1px solid var(--filet-fort);
   list-style: none;
 }
 
+/* Chaque outil : son nom en étiquette, puis ce qu'il apporte au client */
 .skill-list li {
-  padding: 6px 14px;
+  display: grid;
+  grid-template-columns: 10.5rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 6px 18px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--filet);
+}
+
+.skill-nom {
+  justify-self: start;
+  padding: 4px 12px;
   border: 1px solid var(--filet-fort);
   border-radius: var(--rayon);
   color: var(--texte);
   font-family: var(--police-cote);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
+  white-space: nowrap;
+}
+
+.skill-apport {
+  color: var(--texte-doux);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 520px) {
+  .skill-list li {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .about-copy .skills-note {
