@@ -89,8 +89,9 @@ PUBLIER
 
 À COMPLÉTER PAR L'ÉDITEUR
 -------------------------
-- Mentions légales : statut juridique, adresse et numéro SIRET
-  (les trois champs « [À RENSEIGNER] » de mentions-legales.html).
+- Mentions légales : dès l'immatriculation, remplacer la ligne
+  « activité en cours de création » de mentions-legales.html par le
+  statut juridique, l'adresse professionnelle et le numéro SIRET.
 - Confidentialité : mettre la notice à jour si un service est ajouté
   (formulaire, mesure d'audience, cookies…), avec la date en bas de page.
 - Ces modèles ne remplacent pas un conseil juridique et ne réalisent

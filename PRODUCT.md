@@ -30,7 +30,7 @@ Un interlocuteur unique, du premier échange à la mise en ligne, qui explique s
 - Deux démos fictives autonomes, avec leurs propres styles : `demo-plomberie.html` (+ `services.html`, `contact.html`, `plomberie.css`) et `demo-restaurant.html` (+ `restaurant.css`).
 - Ancres à préserver : `#services`, `#offre`, `#realisations`, `#methode`, `#apropos`, `#faq`, `#contact`.
 - Les fichiers CSS et JS sont versionnés par paramètre (`?v=`) pour contourner le cache.
-- Les pages légales contiennent encore des champs `[À RENSEIGNER]` que seul l'éditeur peut compléter.
+- Activité pas encore immatriculée (décision du 09/12/2026 : chercher un premier client avant de créer l'entreprise). Les mentions légales indiquent « activité en cours de création » ; statut juridique, adresse professionnelle et SIRET sont à ajouter dès l'immatriculation.
 - Cloudflare Pages publie tout le contenu du dépôt : aucun fichier de travail ni secret ne doit y être versionné (`.impeccable/` et `.claude/` sont exclus par `.gitignore`).
 
 ## Brand Commitments

@@ -4,3 +4,8 @@
 
 # Configuration locale des serveurs MCP (outil de travail, jamais publiée)
 .mcp.json
+
+# Documents de prospection (contacts d'entreprises) : jamais publiés
+prospects-*.md
+plan-prospection-*.md
+meilleures-methodes-prospection.md
