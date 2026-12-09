@@ -885,8 +885,18 @@ input {
   margin-bottom: 32px;
 }
 
+/* Le lien « Faire connaissance » descend au niveau de la légende du portrait :
+   la colonne de texte finit à la même hauteur que la photo. */
 .about-copy {
   grid-area: copy;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-copy > .text-link {
+  margin-top: auto;
 }
 
 .about-intro h2 {
@@ -926,7 +936,10 @@ input {
 }
 
 .skills h3 {
-  font-size: 1.1rem;
+  font-size: clamp(1.4rem, 2vw, 1.7rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
 }
 
 .skills-note {
