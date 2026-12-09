@@ -28,7 +28,7 @@
   <link rel="icon" type="image/png" href="images/Logo.png">
   <link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=33">
+  <link rel="stylesheet" href="style.css?v=34">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" defer></script>
   <script src="script.js?v=10" defer></script>
@@ -417,22 +417,31 @@
             Vous parlez directement avec moi, en termes simples. Nous faisons le point sur vos idées, je vous présente les possibilités et vous recevez un devis clair pour décider en toute sérénité.
           </p>
 
-          <div class="skills">
+          <a class="text-link" href="#contact">Faire connaissance</a>
+        </div>
+
+        <div class="skills">
+          <div class="skills-head">
             <h3>Les outils avec lesquels je travaille</h3>
-            <ul class="skill-list">
-              <li><span class="skill-nom">HTML</span><span class="skill-apport">Des pages bien structurées, que Google et tous vos visiteurs lisent sans peine.</span></li>
-              <li><span class="skill-nom">CSS</span><span class="skill-apport">Un site soigné, qui s’adapte au téléphone comme à l’ordinateur.</span></li>
-              <li><span class="skill-nom">JavaScript</span><span class="skill-apport">Les petites interactions utiles, sans alourdir la page.</span></li>
-              <li><span class="skill-nom">GSAP</span><span class="skill-apport">Des animations fluides, qui s’effacent pour les visiteurs qui préfèrent moins de mouvement.</span></li>
-              <li><span class="skill-nom">Git</span><span class="skill-apport">Chaque modification est enregistrée et peut être annulée.</span></li>
-              <li><span class="skill-nom">GitHub</span><span class="skill-apport">Votre site est sauvegardé en ligne, en lieu sûr.</span></li>
-              <li><span class="skill-nom">Cloudflare Pages</span><span class="skill-apport">Un hébergement rapide et sécurisé (HTTPS), mis à jour en quelques minutes.</span></li>
-              <li><span class="skill-nom">Lighthouse</span><span class="skill-apport">Chaque site est mesuré : vitesse, accessibilité et référencement.</span></li>
-            </ul>
             <p class="skills-note">Ce site est codé à la main avec ces mêmes outils.</p>
           </div>
-
-          <a class="text-link" href="#contact">Faire connaissance</a>
+          <ul class="skill-groups">
+            <li>
+              <h4>Un site clair et rapide</h4>
+              <ul class="skill-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GSAP</li></ul>
+              <p>Des pages lisibles par Google, pensées pour le téléphone, animées avec retenue.</p>
+            </li>
+            <li>
+              <h4>Rien ne se perd</h4>
+              <ul class="skill-list"><li>Git</li><li>GitHub</li></ul>
+              <p>Chaque modification est enregistrée, et votre site est sauvegardé en lieu sûr.</p>
+            </li>
+            <li>
+              <h4>En ligne et vérifié</h4>
+              <ul class="skill-list"><li>Cloudflare Pages</li><li>Lighthouse</li></ul>
+              <p>Un hébergement sécurisé (HTTPS), et chaque site mesuré : vitesse, accessibilité, référencement.</p>
+            </li>
+          </ul>
         </div>
       </div>
     </section>

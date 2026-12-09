@@ -825,8 +825,9 @@ input {
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   grid-template-areas:
     "portrait intro"
-    "portrait copy";
-  grid-template-rows: auto 1fr;
+    "portrait copy"
+    "outils outils";
+  grid-template-rows: auto 1fr auto;
   align-items: start;
   gap: 0 clamp(48px, 7vw, 112px);
 }
@@ -907,60 +908,103 @@ input {
   line-height: 1.35;
 }
 
+/* Les outils : trois groupes sur toute la largeur, chacun avec ce qu'il apporte au client */
 .skills {
-  margin: 32px 0 20px;
-  padding-top: 24px;
-  border-top: 1px solid var(--filet);
+  grid-area: outils;
+  margin-top: clamp(56px, 7vw, 88px);
+  padding-top: 28px;
+  border-top: 1px solid var(--filet-fort);
+}
+
+.skills-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 24px;
+  margin-bottom: 28px;
 }
 
 .skills h3 {
-  margin-bottom: 14px;
   font-size: 1.1rem;
 }
 
-.skill-list {
-  margin: 0 0 14px;
+.skills-note {
+  color: var(--gris);
+  font-size: 0.95rem;
+}
+
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
   padding: 0;
-  border-top: 1px solid var(--filet-fort);
   list-style: none;
 }
 
-/* Chaque outil : son nom en étiquette, puis ce qu'il apporte au client */
-.skill-list li {
-  display: grid;
-  grid-template-columns: 10.5rem minmax(0, 1fr);
-  align-items: baseline;
-  gap: 6px 18px;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--filet);
+.skill-groups > li {
+  padding: 0 clamp(20px, 3vw, 40px);
+  border-left: 1px solid var(--filet);
 }
 
-.skill-nom {
-  justify-self: start;
-  padding: 4px 12px;
+.skill-groups > li:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.skill-groups > li:last-child {
+  padding-right: 0;
+}
+
+.skill-groups h4 {
+  margin: 0 0 14px;
+  font-family: var(--police-titre);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-list li {
+  padding: 5px 12px;
   border: 1px solid var(--filet-fort);
   border-radius: var(--rayon);
   color: var(--texte);
   font-family: var(--police-cote);
   font-size: 0.92rem;
-  white-space: nowrap;
 }
 
-.skill-apport {
+.skill-groups p {
+  max-width: 34ch;
   color: var(--texte-doux);
   font-size: 0.98rem;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
-@media (max-width: 520px) {
-  .skill-list li {
+@media (max-width: 900px) {
+  .skill-groups {
     grid-template-columns: minmax(0, 1fr);
   }
-}
 
-.about-copy .skills-note {
-  color: var(--gris);
-  font-size: 0.95rem;
+  .skill-groups > li,
+  .skill-groups > li:first-child,
+  .skill-groups > li:last-child {
+    padding: 20px 0;
+    border-left: 0;
+    border-top: 1px solid var(--filet);
+  }
+
+  .skill-groups > li:first-child {
+    padding-top: 0;
+    border-top: 0;
+  }
 }
 
 /* ---------- FAQ ---------- */
@@ -1403,7 +1447,8 @@ details[open] .faq-icon::after {
     grid-template-areas:
       "intro"
       "portrait"
-      "copy";
+      "copy"
+      "outils";
     grid-template-rows: auto;
   }
 
